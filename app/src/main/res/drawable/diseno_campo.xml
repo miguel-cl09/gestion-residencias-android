@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo interior -->
+    <solid android:color="#d9d9d9" />
+
+    <!-- Borde azul -->
+    <stroke
+        android:width="2dp"
+        android:color="#3C598E" />
+
+    <!-- Esquinas redondeadas que coincidan con el CardView -->
+    <corners android:radius="16dp" />
+
+    <!-- Padding interno para que el borde no se tape -->
+    <padding
+        android:left="4dp"
+        android:top="4dp"
+        android:right="4dp"
+        android:bottom="4dp"/>
+</shape>

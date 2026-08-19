@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EAF3FD">
+
+    <!-- Barra superior: Tabs + X en la misma franja -->
+    <LinearLayout
+        android:id="@+id/topBarTramites"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#EAF3FD"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabTramites"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            app:tabMode="fixed"
+            app:tabGravity="fill"
+            app:tabIndicatorColor="#000000" />
+
+        <!-- Botón X alineado a la derecha en la misma barra -->
+        <ImageButton
+            android:id="@+id/btnCerrarTramites"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_vertical"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Cerrar" />
+
+    </LinearLayout>
+
+    <!-- Contenido de las pestañas -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPagerTramites"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

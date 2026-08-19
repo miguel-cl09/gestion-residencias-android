@@ -1,0 +1,324 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#EAF3FD"
+    tools:context=".EstadoResidenciaFragment">
+
+
+    <ImageButton
+        android:id="@+id/btnCerrar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="15dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_close"
+        android:contentDescription="Cerrar" />
+
+    <!--  Contenido principal desplazable  -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="90dp"
+        android:fillViewport="true"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!--  TARJETA: Estado + Progreso  -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/diseno_campo"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <!--  Título principal  -->
+                    <TextView
+                        android:id="@+id/tvTituloEstadoResidencia"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="Estado de mi residencia"
+                        android:textColor="#000000"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                    <!--  Chip con estado actual  -->
+                    <TextView
+                        android:id="@+id/tvChipEstadoResidencia"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_chip_estado"
+                        android:paddingLeft="16dp"
+                        android:paddingTop="4dp"
+                        android:paddingRight="16dp"
+                        android:paddingBottom="4dp"
+                        android:text="EN CURSO"
+                        android:textAllCaps="true"
+                        android:textColor="#ffffff"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                    <!--  Etiqueta progreso  -->
+                    <TextView
+                        android:id="@+id/tvProgresoLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="Progreso general"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+                    <!--  Barra de progreso  -->
+                    <ProgressBar
+                        android:id="@+id/progressResidencia"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="12dp"
+                        android:layout_marginTop="4dp"
+                        android:max="100"
+                        android:progress="40"
+                        android:progressDrawable="@drawable/bg_progress_residencia" />
+                    <!--  Texto abajo de la barra  -->
+                    <TextView
+                        android:id="@+id/tvProgresoDetalle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="200 / 500 horas (40%)"
+                        android:textColor="#333333"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!--  Título línea de tiempo  -->
+            <TextView
+                android:id="@+id/tvTituloTimeline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center"
+                android:text="LÍNEA DE TIEMPO DE RESIDENCIA"
+                android:textColor="#000000"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+            <!--  TARJETA: Timeline / Pasos  -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/diseno_campo"
+                    android:padding="16dp">
+
+                    <!-- Paso 1: Requisitos previos -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso1Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1. Requisitos previos"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso1Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Cumple los requisitos académicos y administrativos para ser elegible a residencias."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 2: Solicitud de residencias -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso2Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="2. Solicitud de residencias"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso2Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Entrega la solicitud de residencias al departamento correspondiente."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 3: Carta de presentación -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso3Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="3. Carta de presentación"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso3Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Se genera la carta de presentación dirigida a la empresa donde realizarás tu residencia."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 4: Carta de aceptación -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso4Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="4. Carta de aceptación"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso4Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="La empresa entrega la carta de aceptación donde confirma que te recibe como residente."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 5: Asignación de asesores y cronograma -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso5Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="5. Asignación de asesores y cronograma"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso5Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Se asigna asesor interno y externo, y se define el cronograma de actividades."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 6: Reportes parciales y reporte final -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso6Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="6. Reportes parciales y reporte final"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso6Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Entregas reportes parciales y el reporte final de residencias según el calendario establecido."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                    <!-- Paso 7: Cierre y liberación -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:id="@+id/tvPaso7Titulo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="7. Cierre y liberación"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:id="@+id/tvPaso7Subtexto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Se emite la carta de término y el acta de calificación para liberar tu residencia profesional."
+                            android:textSize="13sp"
+                            android:textColor="#444444" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!--  Botón para ir a Trámites y formatos  -->
+            <Button
+                android:id="@+id/btnTramitesFormatos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#1B396A"
+                android:fontFamily="@font/lexendecabold"
+                android:padding="12dp"
+                android:text="Ver trámites y formatos"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

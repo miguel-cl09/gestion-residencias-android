@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation.xml">
+
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.example.proyectoresidencia.InformacionPersonalFragment"
+        android:label="Información personal"
+        tools:layout="@layout/fragment_informacion_personal" />
+
+    <fragment
+        android:id="@+id/nav_contacto"
+        android:name="com.example.proyectoresidencia.DatosContactoFragment"
+        android:label="Contacto"
+        tools:layout="@layout/fragment_datos_contacto" />
+
+    <fragment
+        android:id="@+id/nav_estado"
+        android:name="com.example.proyectoresidencia.EstadoResidenciaFragment"
+        android:label="Estado de mi residencia"
+        tools:layout="@layout/fragment_estado_residencia"
+        />
+
+
+</navigation>

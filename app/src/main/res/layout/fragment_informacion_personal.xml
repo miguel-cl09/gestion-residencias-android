@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF3FD"
+    tools:context=".InformacionPersonalFragment">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="20dp">
+
+        <ImageButton
+            android:id="@+id/btnCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="15dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Cerrar" />
+    </FrameLayout>
+
+    <ImageView
+        android:layout_width="270dp"
+        android:layout_height="145dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:src="@drawable/jaguarpersonal"
+        android:contentDescription="Imagen alumno" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="140dp"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/diseno_campo"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etNombrePersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/texto"
+                android:drawablePadding="8dp"
+                android:hint="Nombre empezando por apellido"
+                android:padding="7dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etFechaNacimiento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_date_range_24"
+                android:drawablePadding="8dp"
+                android:hint="Fecha de nacimento"
+                android:inputType="number"
+                android:padding="7dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <Spinner
+                android:id="@+id/spinnerSexoPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_marginTop="5dp"
+                android:hint="Sexo"
+                android:background="@drawable/edittext_bkg"
+                android:drawablePadding="8dp"
+                android:padding="8dp"
+                android:textSize="15dp" />
+
+
+            <EditText
+                android:id="@+id/etCurpPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/outline_passkey_24"
+                android:drawablePadding="8dp"
+                android:hint="Ingresa tu curp"
+                android:padding="7dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+
+            <Spinner
+                android:id="@+id/spinnerCarreraPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/carrera"
+                android:drawablePadding="8dp"
+                android:hint="Carrera"
+                android:padding="7dp"
+                android:textSize="15dp" />
+
+
+            <EditText
+                android:id="@+id/etNumeroControl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/num"
+                android:drawablePadding="8dp"
+                android:hint="NumControl"
+                android:padding="7dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+
+
+            <EditText
+                android:id="@+id/etEnfCondMedicas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/texto"
+                android:drawablePadding="8dp"
+                android:layout_marginTop="5dp"
+                android:enabled="true"
+                android:alpha="1.0"
+                android:hint="¿Cuál o cuáles? (Escribe 'Ninguna' si no aplica)"
+                android:padding="7dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:id="@+id/etCredencialElector"
+                    android:layout_width="210dp"
+                    android:layout_height="wrap_content"
+                    android:text="Sube tu credencial de elector"
+                    android:paddingStart="8dp"
+                    android:paddingTop="7dp"
+                    android:paddingBottom="7dp"
+                    android:textColorHint="#687A7E"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:layout_gravity="center"/>
+
+                <LinearLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="2dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/subirArchivoCredencial"
+                        android:layout_width="27dp"
+                        android:layout_height="27dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="0dp"
+                        android:clickable="true"
+                        android:contentDescription="Subir archivo"
+                        android:focusable="true"
+                        android:src="@drawable/enviar" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visualizarCredencial"
+                        android:layout_width="27dp"
+                        android:layout_height="27dp"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/expediente"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnGuardarDatosPersonales"
+                android:layout_width="200dp"
+                android:layout_height="51dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/lexendecabold"
+                android:text="Guardar datos"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                app:cornerRadius="30dp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

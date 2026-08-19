@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav"
+    app:startDestination="@id/page_alumno">
+
+    <fragment
+        android:id="@+id/page_alumno"
+        android:name="com.example.proyectoresidencia.AlumnoFragment"
+        tools:layout="@layout/fragment_alumno" />
+
+    <fragment
+        android:id="@+id/page_proyecto"
+        android:name="com.example.proyectoresidencia.ConexionFragment2"
+        tools:layout="@layout/fragment_conexion2" />
+
+    <fragment
+        android:id="@+id/page_calendario"
+        android:name="com.example.proyectoresidencia.DocumentoFragment"
+        tools:layout="@layout/fragment_conexion" />
+
+    <fragment
+        android:id="@+id/page_seguimiento"
+        android:name="com.example.proyectoresidencia.SeguimientoFragment"
+        tools:layout="@layout/fragment_seguimiento" />
+
+    <fragment
+        android:id="@+id/page_empresa"
+        android:name="com.example.proyectoresidencia.EmpresaFragment"
+        tools:layout="@layout/fragment_empresa" />
+
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.example.proyectoresidencia.InformacionPersonalFragment"
+        android:label="Información personal"
+        tools:layout="@layout/fragment_informacion_personal" />
+
+    <fragment
+        android:id="@+id/nav_contacto"
+        android:name="com.example.proyectoresidencia.DatosContactoFragment"
+        android:label="Contacto"
+        tools:layout="@layout/fragment_datos_contacto" />
+    <fragment
+        android:id="@+id/nav_estado"
+        android:name="com.example.proyectoresidencia.EstadoResidenciaFragment"
+        android:label="Estado de mi residencia"
+        tools:layout="@layout/fragment_estado_residencia"
+        />
+    <fragment
+        android:id="@+id/nav_tramites"
+        android:name="com.example.proyectoresidencia.TramitesFormatosFragment"
+        tools:layout="@layout/fragment_tramites_formatos" />
+</navigation>

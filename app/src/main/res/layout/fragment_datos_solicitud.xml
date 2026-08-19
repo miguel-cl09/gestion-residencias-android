@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_lista_alumnos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#adbdd7"
+    tools:context=".DatosSolicitudFragment">
+
+
+        <ImageView
+            android:id="@+id/CerrarPagina"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/cerrar_pagina"
+            android:layout_marginTop="25dp"
+            android:layout_marginLeft="335dp"
+            android:contentDescription="Logo jaguar" />
+        <ImageView
+            android:id="@+id/jaguar"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/jaguars"
+            android:layout_marginLeft="160dp"
+            android:layout_marginTop="25dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Logo jaguar" />
+
+
+    <!-- RecyclerView debajo del encabezado -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerListaSolicitudes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="140dp"
+        android:paddingHorizontal="12dp"
+        android:clipToPadding="false" />
+
+</FrameLayout>

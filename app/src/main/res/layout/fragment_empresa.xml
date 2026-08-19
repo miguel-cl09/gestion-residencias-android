@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#EAF3FD"
+    tools:context=".EmpresaFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="593dp"
+        android:layout_marginTop="10dp"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/diseno_campo"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etNombreEmpresa"
+                android:layout_width="341dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/texto"
+                android:drawablePadding="8dp"
+                android:hint="Nombre de la empresa/institucion"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal">
+
+                <Spinner
+                    android:id="@+id/spinnerSector"
+                    android:layout_width="115dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/edittext_bkg"
+                    android:drawablePadding="8dp"
+                    android:padding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/rfc"
+                    android:layout_width="195dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/edittext_bkg"
+                    android:drawableLeft="@drawable/carrera"
+                    android:drawablePadding="8dp"
+                    android:hint="RFC"
+                    android:padding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:textSize="15dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etDomicilioEmpresa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_location_city_24"
+                android:drawablePadding="8dp"
+                android:hint="Domicilio de la empresa"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etColonia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_add_location_24"
+                android:drawablePadding="8dp"
+                android:hint="Colonia"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etCP"
+                    android:layout_width="155dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/edittext_bkg"
+                    android:drawableLeft="@drawable/baseline_email_24"
+                    android:drawablePadding="8dp"
+                    android:hint="C.P"
+                    android:inputType="number"
+                    android:padding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/etFax"
+                    android:layout_width="155dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/edittext_bkg"
+                    android:drawableLeft="@drawable/baseline_fax_24"
+                    android:drawablePadding="8dp"
+                    android:hint="Fax"
+                    android:inputType="number"
+                    android:padding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:textSize="15dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etCiudad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_location_city_24"
+                android:drawablePadding="8dp"
+                android:hint="Ciudad"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_phone_24"
+                android:drawablePadding="8dp"
+                android:hint="Telefono (no celular)"
+                android:inputType="number"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etMision"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/num"
+                android:drawablePadding="8dp"
+                android:hint="Mision de la empresa"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etNombreTitular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Nombre del Titular de la institucion o empresa"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etPuestoTitular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Puesto del titular"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etNombreAsesorExterno"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Nombre del Asesor Externo"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etPuestoAsesorExterno"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Puesto del Asesor Externo"
+                android:padding="12dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etNombreFirma"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Nombre de la persona que firmará el convenio de residencial"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <EditText
+                android:id="@+id/etPuestoNombreFirma"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Puesto de la persona que firmará el convenio de residencial"
+                android:padding="8dp"
+                android:textColorHint="#687A7E"
+                android:textSize="15dp" />
+
+            <Button
+                android:id="@+id/btnGuardarEmpresa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/lexendecabold"
+                android:text="Guardar datos de la empresa"
+                android:textColor="@color/white"
+                app:cornerRadius="30dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

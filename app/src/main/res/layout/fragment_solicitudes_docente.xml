@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_solicitudes_docente"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF3FD">
+
+    <!-- RecyclerView ocupando toda la pantalla -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewSolicitudes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Mensaje cuando no hay solicitudes -->
+    <TextView
+        android:id="@+id/tvEmptySolicitudes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:text="No hay solicitudes en este momento"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:fontFamily="@font/ptsansbold"
+        android:visibility="gone" />
+
+    <!-- Botón X flotando arriba a la derecha -->
+    <ImageButton
+        android:id="@+id/btnCerrarSolicitudes"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="15dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_close"
+        android:contentDescription="Cerrar" />
+
+</FrameLayout>

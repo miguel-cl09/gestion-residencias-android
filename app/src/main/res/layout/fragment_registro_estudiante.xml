@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".RegistroEstudianteFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Contenedor jaguar + X superpuesta -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="190dp"
+                android:src="@drawable/registerjaguar" />
+
+                <ImageButton
+                    android:id="@+id/btnCerrarRegistro"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="8dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/ic_close"
+                    android:contentDescription="Cerrar registro" />
+            </FrameLayout>
+
+            <EditText
+                android:id="@+id/textUsuario"
+                android:layout_width="300dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:padding="8dp"
+                android:hint="Usuario"
+                android:textColor="@color/black"
+                android:drawableLeft="@drawable/baseline_email_24"
+                android:drawablePadding="8dp"
+                android:textColorHint="#687A7E"
+                android:background="@drawable/edittext_bkg"/>
+
+            <EditText
+                android:id="@+id/textNombre"
+                android:layout_width="300dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:padding="8dp"
+                android:hint="Nombre Completo"
+                android:textColor="@color/black"
+                android:drawableLeft="@drawable/baseline_email_24"
+                android:drawablePadding="8dp"
+                android:textColorHint="#687A7E"
+                android:background="@drawable/edittext_bkg"/>
+
+            <EditText
+                android:id="@+id/textNoControl"
+                android:layout_width="300dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:padding="8dp"
+                android:hint="No. Control"
+                android:textColor="@color/black"
+                android:drawableLeft="@drawable/baseline_email_24"
+                android:drawablePadding="8dp"
+                android:textColorHint="#687A7E"
+                android:background="@drawable/edittext_bkg"/>
+
+            <EditText
+                android:id="@+id/textProyecto"
+                android:layout_width="300dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:padding="8dp"
+                android:hint="Proyecto"
+                android:textColor="@color/black"
+                android:drawableLeft="@drawable/baseline_email_24"
+                android:drawablePadding="8dp"
+                android:textColorHint="#687A7E"
+                android:background="@drawable/edittext_bkg"/>
+
+            <!-- Campo Contraseña con ojito -->
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp">
+
+                <EditText
+                    android:id="@+id/registroContraseña"
+                    android:layout_width="300dp"
+                    android:layout_height="52dp"
+                    android:padding="8dp"
+                    android:hint="Contraseña"
+                    android:textColor="@color/black"
+                    android:inputType="textPassword"
+                    android:drawableLeft="@drawable/baseline_lock_24"
+                    android:drawablePadding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:background="@drawable/edittext_bkg"/>
+
+                <ImageView
+                    android:id="@+id/iv_toggle_registro_password"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="10dp"
+                    android:src="@drawable/baseline_visibility_off_24"/>
+            </FrameLayout>
+
+            <!-- Campo Confirmar Contraseña con ojito -->
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp">
+
+                <EditText
+                    android:id="@+id/registroConfirmarContraseña"
+                    android:layout_width="300dp"
+                    android:layout_height="52dp"
+                    android:padding="8dp"
+                    android:paddingEnd="40dp"
+                    android:hint="Confirmar Contraseña"
+                    android:textColor="@color/black"
+                    android:inputType="textPassword"
+                    android:drawableLeft="@drawable/baseline_password_24"
+                    android:drawablePadding="8dp"
+                    android:textColorHint="#687A7E"
+                    android:background="@drawable/edittext_bkg"/>
+
+                <ImageView
+                    android:id="@+id/iv_toggle_registro_confirm"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="10dp"
+                    android:src="@drawable/baseline_visibility_off_24"/>
+            </FrameLayout>
+
+            <Button
+                android:id="@+id/signup_button"
+                android:layout_width="183dp"
+                android:layout_height="51dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/lexendecabold"
+                android:text="Registrarse"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                app:cornerRadius="30dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

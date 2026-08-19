@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF3FD"
+    tools:context=".DocumentoFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/jaguarCalendario"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/jaguarpdf"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/diseno_campo"
+            android:layout_marginTop="10dp"
+            android:padding="16dp"
+            android:elevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Columna de textos (título + fecha límite) -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/etTitulo1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lexendecabold"
+                    android:hint="1. Seguimiento"
+                    android:textColor="#000000"
+                    android:textColorHint="#373636"
+                    android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvFechaLimite1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fecha límite: -"
+                        android:textSize="13sp"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#555555" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/guardar1"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/enviar"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visualizar1"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/expediente"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/diseno_campo"
+            android:layout_marginTop="10dp"
+            android:padding="16dp"
+            android:elevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/etTitulo2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lexendecabold"
+                        android:hint="2. Evaluación"
+                        android:textColor="#000000"
+                        android:textColorHint="#373636"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvFechaLimite2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fecha límite: -"
+                        android:textSize="13sp"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#555555" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/guardar2"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/enviar"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visualizar2"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/expediente"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/diseno_campo"
+            android:layout_marginTop="10dp"
+            android:padding="16dp"
+            android:elevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/etTitulo3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lexendecabold"
+                        android:hint="3. Resultado"
+                        android:textColor="#000000"
+                        android:textColorHint="#373636"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvFechaLimite3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fecha límite: -"
+                        android:textSize="13sp"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#555555" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/guardar3"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/enviar"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.2"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visualizar3"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/expediente"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

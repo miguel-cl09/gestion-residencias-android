@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- CARD 1: Cronograma -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/diseno_campo">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tvTituloCronograma"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/lexendecabold"
+                        android:text="Cronograma"
+                        android:textColor="#000000"
+                        android:textSize="15sp" />
+
+                    <LinearLayout
+                        android:id="@+id/btnSubirCronograma"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/enviar" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnVerCronograma"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/expediente" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvEstadoCronograma"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Sin enviar"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- CARD 2: Formato de evaluación -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/diseno_campo">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tvTituloFormatoEval"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/lexendecabold"
+                        android:text="Formato de evaluación"
+                        android:textColor="#000000"
+                        android:textSize="15sp" />
+
+                    <LinearLayout
+                        android:id="@+id/btnSubirFormatoEval"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/enviar" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnVerFormatoEval"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/expediente" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvEstadoFormatoEval"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Sin enviar"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- CARD 3: Formato de seguimiento -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/diseno_campo">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tvTituloFormatoSeg"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/lexendecabold"
+                        android:text="Formato de seguimiento"
+                        android:textColor="#000000"
+                        android:textSize="15sp" />
+
+                    <LinearLayout
+                        android:id="@+id/btnSubirFormatoSeg"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/enviar" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnVerFormatoSeg"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:orientation="horizontal"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/domuentos"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:src="@drawable/expediente" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvEstadoFormatoSeg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Sin enviar"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- CARD 4: Resumen de reportes parciales -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/diseno_campo">
+
+                <TextView
+                    android:id="@+id/tvTituloResumenReportes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Reportes parciales"
+                    android:fontFamily="@font/lexendecabold"
+                    android:textColor="#000000"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/tvReporte1Resumen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Reporte 1: -"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+
+                <TextView
+                    android:id="@+id/tvReporte2Resumen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Reporte 2: -"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+
+                <TextView
+                    android:id="@+id/tvReporteFinalResumen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Reporte final: -"
+                    android:textSize="13sp"
+                    android:textColor="#555555" />
+
+                <Button
+                    android:id="@+id/btnVerReportes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#1D286B"
+                    android:fontFamily="@font/lexendecabold"
+                    android:paddingHorizontal="16dp"
+                    android:text="Subir reportes"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

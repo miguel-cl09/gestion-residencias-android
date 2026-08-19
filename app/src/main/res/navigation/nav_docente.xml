@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_docente"
+    app:startDestination="@id/nav_docente_lista">
+
+    <!-- Fragmento: Lista de alumnos (Docente) -->
+    <fragment
+        android:id="@+id/nav_docente_lista"
+        android:name="com.example.proyectoresidencia.DocenteFragment"
+        android:label="Lista de alumnos"
+        tools:layout="@layout/fragment_docente" />
+
+    <!-- Fragmento: Calendario del Docente -->
+    <fragment
+        android:id="@+id/page_calendario_docente"
+        android:name="com.example.proyectoresidencia.CalendarioHorarioDocenteFragment"
+        android:label="Calendario"
+        tools:layout="@layout/fragment_calendario_horario_docente" />
+
+    <!-- Fragmento: Seguimiento del Docente -->
+    <fragment
+        android:id="@+id/page_seguimiento_docente"
+        android:name="com.example.proyectoresidencia.SeguimientoDocenteFragment"
+        android:label="Seguimiento"
+        tools:layout="@layout/fragment_seguimiento_docente" />
+
+    <fragment
+        android:id="@+id/fragment_SolicitudesDocente"
+        android:name="com.example.proyectoresidencia.Fragment_SolicitudesDocente"
+        android:label="Solicitudes"
+        tools:layout="@layout/fragment_solicitudes_docente" />
+
+    <fragment
+        android:id="@+id/page_tramites_docente"
+        android:name="com.example.proyectoresidencia.TramitesDocenteFragment"
+        tools:layout="@layout/fragment_tramites_docente" >
+        <argument
+            android:name="uidAlumno"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

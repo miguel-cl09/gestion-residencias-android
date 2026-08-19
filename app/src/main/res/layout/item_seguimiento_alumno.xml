@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardUseCompatPadding="false"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/diseno_campo"
+        android:padding="16dp">
+
+        <!-- Título de la actividad -->
+        <TextView
+            android:id="@+id/tvTituloActividadAlumno"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lexendecabold"
+            android:text="1. Seguimiento"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivEstadoActividadAlumno"
+            app:layout_constraintHorizontal_bias="0" />
+
+        <!-- Ícono de estado (revision / aceptado / rechazado) -->
+        <ImageView
+            android:id="@+id/ivEstadoActividadAlumno"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/revision"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Texto del estado -->
+        <TextView
+            android:id="@+id/tvEstadoActividadAlumno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="En revisión"
+            android:textColor="#121212"
+            android:textSize="15sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/ivEstadoActividadAlumno"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Fila archivo (icono PDF + nombre) -->
+        <ImageView
+            android:id="@+id/iconPdfAlumno"
+            android:layout_width="23dp"
+            android:layout_height="23dp"
+            android:src="@drawable/pdf"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tvTituloActividadAlumno"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvNombreArchivoAlumno"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="documento1.pdf"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            app:layout_constraintTop_toTopOf="@id/iconPdfAlumno"
+            app:layout_constraintBottom_toBottomOf="@id/iconPdfAlumno"
+            app:layout_constraintStart_toEndOf="@id/iconPdfAlumno"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Label Comentarios -->
+        <TextView
+            android:id="@+id/tvLabelComentariosAlumno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Comentarios:"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/iconPdfAlumno"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Comentario (solo lectura, con scroll interno) -->
+        <TextView
+            android:id="@+id/tvComentariosActividadAlumno"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/documento_prin"
+            android:padding="8dp"
+            android:text=""
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:scrollbars="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvLabelComentariosAlumno"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

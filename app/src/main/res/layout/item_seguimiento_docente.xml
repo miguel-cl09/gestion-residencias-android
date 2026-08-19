@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardUseCompatPadding="false"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <!-- CONTENEDOR PADRE CORRECTO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- BLOQUE: layoutEvaluacion -->
+        <LinearLayout
+            android:id="@+id/layoutEvaluacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/diseno_campo"
+            android:layout_marginTop="0dp"
+            android:padding="16dp">
+
+            <!-- Título de la actividad -->
+            <TextView
+                android:id="@+id/etTituloActividad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/lexendecabold"
+                android:hint="Nombre de la actividad"
+                android:textColor="#000000"
+                android:textColorHint="#373636"
+                android:textSize="15sp" />
+
+            <!-- FILA ESTADO (texto + icono) -->
+            <LinearLayout
+                android:id="@+id/layoutEstadoDocente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+
+                <TextView
+                    android:id="@+id/tvEstadoActividadDocente"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="En revisión"
+                    android:textColor="#121212"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:id="@+id/ivEstadoActividadDocente"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/revision" />
+            </LinearLayout>
+
+            <!-- Fila PDF -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <ImageView
+                    android:id="@+id/iconPdf"
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:src="@drawable/pdf"
+                    android:layout_marginLeft="20dp" />
+
+                <TextView
+                    android:id="@+id/etNombreArchivo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_weight="1"
+                    android:hint="Nombre del Archivo."
+                    android:textColor="#000000"
+                    android:textColorHint="#373636"
+                    android:textSize="15sp" />
+
+                <LinearLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:orientation="horizontal"
+                    android:background="@drawable/domuentos"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visualizar1"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:src="@drawable/expediente"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Label Comentarios -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Comentarios:"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!-- Comentarios -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp">
+
+                <EditText
+                    android:id="@+id/etComentariosActividad"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/documento_prin"
+                    android:hint="Escribe un comentario"
+                    android:gravity="top|start"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textColorHint="#373636"
+                    android:textSize="16sp"
+                    android:inputType="textMultiLine"
+                    android:scrollbars="vertical"
+                    android:overScrollMode="ifContentScrolls" />
+            </LinearLayout>
+
+            <!-- Botones Aceptar / Rechazar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/aceptarActividad"
+                    android:layout_width="0dp"
+                    android:layout_height="47dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="#357844"
+                    android:fontFamily="@font/lexendecabold"
+                    android:padding="10dp"
+                    android:text="Aceptar"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    app:cornerRadius="20dp" />
+
+                <Button
+                    android:id="@+id/rechazarActividad"
+                    android:layout_width="0dp"
+                    android:layout_height="47dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="#902d17"
+                    android:fontFamily="@font/lexendecabold"
+                    android:padding="10dp"
+                    android:text="Rechazar"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    app:cornerRadius="20dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

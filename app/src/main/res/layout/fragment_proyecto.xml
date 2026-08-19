@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/spinnerNumResidentes"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:paddingBottom="32dp"
+    android:background="#EAF3FD"
+    tools:context=".ProyectoFragment">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="300dp"
+            android:layout_height="130dp"
+            android:contentDescription="Banner"
+            android:src="@drawable/residencia" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="459dp"
+            android:background="@drawable/diseno_campo"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/etNomProy"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/outline_assignment_24"
+                android:drawablePadding="8dp"
+                android:hint="Nombre del Proyecto"
+                android:padding="10dp"
+                android:textColorHint="#687A7E"
+                android:textSize="16dp" />
+
+            <Spinner
+                android:id="@+id/etOpcionElegida"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/outline_library_add_check_24"
+                android:drawablePadding="8dp"
+                android:padding="10dp"
+                android:textColorHint="#BEBEBE"
+                android:textSize="16dp" />
+
+            <EditText
+                android:id="@+id/etPeriodoProyectado"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_pending_actions_24"
+                android:drawablePadding="8dp"
+                android:hint="Periodo: mes inicio - mes final"
+                android:padding="10dp"
+                android:textColorHint="#687A7E"
+                android:textSize="16dp" />
+
+            <Spinner
+                android:id="@+id/etNumResidentes"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edittext_bkg"
+                android:drawableLeft="@drawable/baseline_person_24"
+                android:drawablePadding="8dp"
+                android:hint="Numero de residentes"
+                android:inputType="number"
+                android:padding="10dp"
+                android:textColorHint="#BEBEBE"
+                android:textSize="16dp" />
+
+            <Button
+                android:id="@+id/btn_guardar_proyecto"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:fontFamily="@font/lexendecabold"
+                android:padding="10dp"
+                android:text="Guardar Proyecto"
+                android:textColor="@color/white"
+                android:textSize="16dp"
+                app:cornerRadius="30dp" />
+
+            <Button
+                android:id="@+id/btn_pdf"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#902d17"
+                android:fontFamily="@font/lexendecabold"
+                android:padding="10dp"
+                android:text="Descargar PDF"
+                android:textColor="@color/white"
+                android:textSize="15dp"
+                app:cornerRadius="30dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
